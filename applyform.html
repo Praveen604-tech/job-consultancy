@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Career Crafter</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}">
+  <link rel="stylesheet" type="text/css" href="{% static 'css/apply.css' %}">
+  
+  <script src="{% static 'js\aplyform.js' %}"></script>
+</head>
+<body class="font">
+
+    <div class="container-fluid" id="one">
+    <div class="spiner"><img id="im" src="{% static 'img/Nice Logo.png' %}" height="150px" width="150px"></div>
+    <h1 style="color: black;"><i>Career Crafter</i></h1>
+    </div>
+
+      <nav class="navbar navbar-expand-sm mt-0 ">
+      
+
+          <ul class="navbar-nav" id="font"  style= "margin-left: 270px; " width="100%;">
+            <li class="a">
+              <a class="nav-link" href="{% url 'home.html' %}">Home</a>
+            </li>
+          
+              <a class="nav-link" href="{% url 'current.html' %}">Current Opening</a>
+                  
+              <a class="nav-link" href="{% url 'galleryphoto.html' %}">Gallery Photo</a>
+  
+              <a class="nav-link" href="{% url 'feedback_form.html' %}">FeedBack Form</a>
+    
+              <a class="nav-link" href="{% url 'event.html' %}">Events</a>
+          
+              <a class="nav-link" href="{% url 'contact_form.html' %}">Contact us</a>
+          </ul>
+      
+        </nav>
+      </div>
+
+
+      <div class="container-fluid mt-0" >
+        <!-- Carousel -->
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+        
+          <!-- Indicators/dots -->
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+            
+          </div>
+          
+          <!-- The slideshow/carousel -->
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="{% static 'img/apply1.jpg' %}" alt="Los Angeles" class="d-block" height="600px" width="100%">
+              <div class="carousel-caption"><h4 style="color:black">"Connecting Dreams to Careers"</h4></div>
+          
+            </div>
+          </div>
+          
+          <!-- Left and right controls/icons -->
+          
+        <div class="container-fluid mt-2 p-2" style="background-color:rgb(231, 122, 5); text-align:center;">
+          <h3><marquee><i>Apply Form</i></marquee></h3></div>
+    
+    
+          <div class="container-fluid bg-light text-dark p-2 mt-3">
+            
+      <div class="row">
+        <div class="col-6">
+          
+          <h2>Job Application Form</h2>
+          <form method="post" action="">
+              {% csrf_token %}
+              <label for="username">User Name:</label>
+              <input type="text" id="username" name="username" onclick="a()"><br>
+  
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" onclick="b()"><br>
+  
+              <label for="phone">Phone:</label>
+              <input type="phone" id="phone" name="phone" onclick="c()"><br>
+  
+              <label for="experience">Experience:</label>
+              <input type="experience" id="experience" name="experience" onclick="d()">
+                 
+                  
+              </select><br>
+  
+              <label for="message">Message:</label>
+              <textarea id="message" name="message" rows="4" cols="50" onclick="e()"></textarea>
+  
+              <button type="submit" onclick="nm()">Submit</button>
+          </form>
+      </div>
+      <div class="col-6"  data-aos="zoom-in" data-aos-offset="200"><img src="{% static 'img/apply.jpg' %}" height="800px" width="100%"></div>
+    </div>
+    </div>
+
+
+
+
+    <footer style="height:430px">
+      <div class="contain">
+          <div class="row" id="foot">
+                <div class="col" id="company">
+                    <img src="{% static 'img/Nice Logo.png' %}" alt="" class="Logo">
+                    <p style="font-size:20px">
+                      Elevating Careers, Empowering Futures: Where Opportunities Meet Ambition.
+                    </p>
+                </div>
+    
+    
+                <div class="col" id="services">
+                   <h3>Current opening</h3>
+                   <div class="links">
+                      <h4><a href="{url 'SDdescription.html' %}"><h5>Software Developer</h4></a>
+                      <h4><a href="{url 'jdescription.html' %}"><h5>Java Developer</h4></a>
+                      <h4><a href="{url 'FDdescription.html' %}"><h5>Front-end Developer</h4></a>
+                      <h4><a href="{% url 'FSDdescription.html' %}"><h5>Full Stack Developer</h4></a>
+                      <h4><a href="{% url 'pydescription.html' %}"><h5>Python Developer</h4></a>
+                      <h4><a href="{% url 'rjdescription.html' %}"><h5>React Js Developer</h4></a>
+                   </div>
+                </div>
+    
+                <div class="col" id="useful-links">
+                   <h3>Links</h3>
+                   <div class="links">
+                    <h5><a href="{% url 'index.html' %}">Career Crafter</a></h5>
+                    <h5><a href="{% url 'home.html' %}">Home</a></h5>
+                    <h5><a href="{% url 'current.html' %}">Current Opening</a></h5>
+                    <h5><a href="{% url 'galleryphoto.html' %}">Gallery Photo</a><h5>
+                    <h5><a href="{% url 'event.html' %}">Event</a><h5>
+                   
+                   </div>
+                </div>
+    
+                <div class="col" id="contact">
+                    <h4>Contact</h4>
+                    <div class="contact-details">
+                       <i class="fa fa-location"></i>
+                       <p style="font-size:20px">FF-42, Procube Avenue, <br> NY, USA</p>
+                    </div>
+                    <div class="contact-details">
+                       <i class="fa fa-phone"></i>
+                       <p style="font-size:20px">+91-8755856858</p>
+                    </div>
+                </div>
+          </div>          
+      </div>
+    </footer>
+</body>
+</html>

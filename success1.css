@@ -1,0 +1,34 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: peachpuff;
+}
+
+
+.container {
+    text-align: center;
+}
+
+h2 {
+    color: rgb(26, 23, 4);
+    font-size: 24px;
+}
+
+
+p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#ico {
+    margin-bottom: 500px;
+    margin-left: -50px;
+    color: aliceblue;
+}
+.head{
+    height: -100px;
+}
